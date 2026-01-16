@@ -1,0 +1,80 @@
+# Capstone Project 1 – M2M Data Talent  
+**Healthcare Breach Analysis Using Python & Power BI**
+
+## 🧭 Overview
+This project analyzes 10 years of U.S. healthcare data breaches to uncover high-risk incidents, regulatory exposure, vendor-related weaknesses, and systemic patterns. The goal is to support GRC decision-making through data-driven insights.
+
+## 🗂 Data Sources
+- **Primary dataset**: HHS OCR Breach Portal (U.S. Healthcare)  
+  [https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf](https://ocrportal.hhs.gov/ocr/breach/breach_report.jsf)  
+- **Validation**: Individual breach details verified using publicly available notification reports  
+- **Raw folder**: Contains original breach data files  
+- **Processed folder**: Contains cleaned and structured CSVs including:
+  - `breach_data_cleaned.csv`  
+  - `top_30_candidates.csv`  
+  - `top_100_candidates.csv`  
+  - Research preference and temporal breakdowns
+
+## 🛠 Tools & Technologies
+- **Python (Google Colab)**  
+  - Libraries: Pandas, NumPy, Matplotlib, Seaborn  
+  - Used for data cleaning, transformation, and validation  
+- **Power BI**  
+  - Used for modeling, DAX measures, and dashboard creation  
+- **Google Drive**  
+  - Used for organizing raw and processed datasets
+
+## 🔄 Workflow Summary
+1. **Data Extraction**  
+   - Downloaded breach data from HHS OCR portal  
+2. **Data Cleaning (Colab)**  
+   - Removed duplicates, standardized formats, added impact categories  
+   - Exported cleaned dataset to `processed` folder  
+3. **Validation**  
+   - Manually reviewed breach descriptions and added verified summaries  
+4. **Power BI Modeling**  
+   - Built relationships, created DAX measures, and visualized breach trends  
+5. **Insights & Reporting**  
+   - Identified top 30 critical incidents  
+   - Mapped breach cost vs individuals affected  
+   - Highlighted vendor and systemic vulnerabilities
+
+##  Key Findings
+- A small number of catastrophic breaches drive most regulatory and financial risk  
+- Vendor and business associate incidents are major contributors  
+- Critical-impact breaches show highest cost and reputational damage  
+- Systemic weaknesses appear across multiple years and entities
+
+## Files Included
+- `data_cleaning.ipynb` – Colab notebook for preprocessing  
+- `breach_data_cleaned.csv` – Final structured dataset  
+- `Healthcare_Breach_Analysis.pbix` – Power BI dashboard  
+- Capstone presentation slides  
+- Final video walkthrough
+
+##  How to Run
+### Python (Google Colab)
+1. Open 
+
+Capstone_Project_1_breach_analysis_in_Health_care_tech_industry.ipynb
+
+in Google Colab  
+
+2. Install dependencies:
+   ```python
+   !pip install pandas numpy matplotlib seaborn
+Mount Google Drive and run all cells
+
+Output files will be saved in /data/processed/
+
+Power BI
+Open Healthcare_Breach_Analysis.pbix
+
+Refresh data
+
+Explore dashboards and visuals
+
+ Author
+
+Basim Hussain  
+Capstone Project 1 – M2M Data Talent
